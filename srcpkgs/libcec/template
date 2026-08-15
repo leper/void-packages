@@ -3,7 +3,7 @@ pkgname=libcec
 version=8.1.7
 revision=1
 build_style=cmake
-configure_args="Python_ADDITIONAL_VERSIONS=${py3_ver}"
+configure_args="Python_ADDITIONAL_VERSIONS=${py3_ver} -DHAVE_LINUX_API=1"
 hostmakedepends="pkg-config libtool swig"
 makedepends="eudev-libudev-devel p8-platform-devel
  libXrandr-devel python3-devel"
